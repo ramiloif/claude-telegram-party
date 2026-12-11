@@ -37,6 +37,7 @@ You (Telegram) ──► Bot ──► tg-watch.py (long-poll, waits up to 50s)
    # or for a repo (works in cloud sessions too), then commit:
    cp -r claude-telegram-party/skills/telegram-party your-repo/.claude/skills/
    ```
+   - Cloud sessions and Claude Projects: upload [`telegram-party.zip`](telegram-party.zip) at [claude.ai/customize/skills/yours](https://claude.ai/customize/skills/yours), or commit the folder to a repo's `.claude/skills/`.
 4. **Say to Claude**: "start the Telegram party". It runs `tg-whoami.py` to find your user id, asks you to set `TG_ALLOWED_USERS`, then starts listening.
 
 ## Configuration
